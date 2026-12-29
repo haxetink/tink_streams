@@ -18,7 +18,7 @@ jobs:
           - stable
           - nightly
         tink_core:
-          - v1
+          - '2.1.1'
           - master
         target:
           - cpp
